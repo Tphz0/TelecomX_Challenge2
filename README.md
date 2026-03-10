@@ -52,10 +52,8 @@ Esta división permite evaluar el rendimiento de los modelos en datos que no fue
 
 ### e. Entrenamiento de modelos
 Se entrenaron dos modelos de clasificación para predecir el churn.
-
 #### e.1. Random Forest
 Este modelo utiliza múltiples árboles de decisión para mejorar la capacidad de generalización y reducir el sobreajuste.
-
 #### e.2. XGBoost
 Un modelo basado en boosting que combina múltiples árboles para mejorar el rendimiento predictivo.
 Ambos modelos permiten identificar qué variables tienen mayor importancia en la predicción del churn.
